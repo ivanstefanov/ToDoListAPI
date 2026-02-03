@@ -23,7 +23,7 @@ namespace PaymentsAPI.Repositories
         {
             var list = new ToDoList()
             {
-                Title = "test list",
+                Title = "test list 123",
                 AddedOn = DateTime.Now,
                 EditedBy = 1,
                 EditedOn = DateTime.Now,

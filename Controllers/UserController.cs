@@ -19,7 +19,7 @@ namespace PaymentsAPI.Controllers
         }
 
         /// <summary>
-        /// Authenticate an user with specific role and returns the JWT token for this user. 
+        /// Authenticate an user with specific role and returns the JWT token for this user.  123
         /// After successful response, the returned JWT token should be copied and pasted into the "Authorize" popup of this page in order to be used for the next responses as an authnetication token
         /// </summary>
         /// <param name="role">The role. For the purpose of the demo is good to use "admin" or "customer" for values</param>
